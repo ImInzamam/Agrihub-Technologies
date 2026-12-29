@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="AGRIHUB">
+  <link rel="apple-touch-icon" href="assets/agrihub-logo.png">
+  <title>AGRIHUB TECHNOLOGIES | The Future of Global Trade</title>
+  <meta name="description" content="Agrihub Technologies — 13 business & export sectors including Nutraceuticals Products, Medical devices/Surgical & Hospital Consumables, Agriculture & Agro Products (Brix 7–9 cherry tomatoes & residue-free cardamom), Spices/Tea/Coffee, FMCG, Industrial, Construction, CCTV, Consultancy, Online Education, IT/AI, Apparel & Textiles, and Complete Travel Solutions with Hajj and Umrah.">
+  <meta name="theme-color" content="#030612">
+
+  <!-- Google Search Console: paste your verification token into content="" -->
+  <meta name="google-site-verification" id="gsc-meta" content="">
+
+  <!-- Google Tag Manager & Google Analytics (GA4) are initialized via js/google-services.js
+       or Admin -> SEO, WhatsApp & Provider once you add your real GTM-XXXXXXX / G-XXXXXXXXXX IDs. -->
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="AGRIHUB TECHNOLOGIES | The Future of Global Trade Starts Here">
+  <meta property="og:description" content="Connecting Industries. Empowering Businesses. Moving the World Forward.">
+  <meta property="og:image" content="assets/agrihub-logo.png">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/png" href="assets/agrihub-logo.png">
+
+  <!-- Fonts: Display, UI, Mono + Arabic RTL & Malayalam -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Noto+Sans+Arabic:wght@400;600;700&family=Noto+Sans+Malayalam:wght@400;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- FontAwesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+  <!-- Futuristic Design System -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Google Tag Manager (noscript) — replace GTM-XXXXXXX with your real Container ID when active
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-XXXXXXX" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  -->
+
+  <!-- Ambient Atmospheric Lighting & Grid -->
+  <div class="ambient-canvas" aria-hidden="true"></div>
+  <div class="ambient-grid" aria-hidden="true"></div>
+  <div class="cursor-glow" id="cursor-glow" aria-hidden="true"></div>
+
+  <!-- ==========================================================================
+       FLOATING GLASS NAVIGATION
+       ========================================================================== -->
+  <header class="floating-header" id="floating-header">
+    <div class="nav-shell">
+      <a href="#home" class="brand notranslate" translate="no" aria-label="AGRIHUB TECHNOLOGIES Home">
+        <img src="assets/agrihub-logo.png" alt="AGRIHUB TECHNOLOGIES" class="brand-logo-img">
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#home" class="active" data-i18n="nav_home">Home</a></li>
+          <li><a href="#industries" data-i18n="nav_industries">Industries</a></li>
+          <li><a href="#products" data-i18n="nav_products">Products</a></li>
+          <li><a href="#about" data-i18n="nav_about">About Us</a></li>
+          <li><a href="#blog" data-i18n="nav_blog">Blog</a></li>
+          <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="gt-nav-slot notranslate" translate="no" aria-label="Google Translate">
+          <div id="google_translate_element"></div>
+        </div>
+        <button type="button" class="lang-trigger js-open-lang notranslate" translate="no" aria-label="Select Language">
+          <i class="fa-solid fa-globe"></i>
+          <span class="js-lang-code">EN</span>
+        </button>
+        <a href="https://wa.me/919061231244?text=Hello%20Agrihub%20Export%20Team%2C%20I%20would%20like%20to%20request%20a%20quote." target="_blank" rel="noopener" class="btn btn-wa btn-sm js-wa-direct" data-wa-msg="Hello Agrihub Export Team, I would like to request a quote.">
+          <i class="fa-brands fa-whatsapp"></i>
+          <span data-i18n="nav_quote">Get a Quote</span>
+        </a>
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Open Navigation Menu">
+          <i class="fa-solid fa-bars-staggered"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Fullscreen Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-label="Mobile Navigation">
+    <button type="button" class="mobile-drawer-close" id="mobile-drawer-close" aria-label="Close Menu">
+      <i class="fa-solid fa-xmark"></i>
+    </button>
+    <a href="#home" data-i18n="nav_home">Home</a>
+    <a href="#industries" data-i18n="nav_industries">Industries</a>
+    <a href="#products" data-i18n="nav_products">Products</a>
+    <a href="#about" data-i18n="nav_about">About Us</a>
+    <a href="#blog" data-i18n="nav_blog">Blog</a>
+    <a href="#contact" data-i18n="nav_contact">Contact</a>
+    <button type="button" class="btn btn-glass js-open-lang">
+      <i class="fa-solid fa-globe"></i> Language: <span class="js-lang-code">EN</span>
+    </button>
+  </div>
+
+  <main>
+    <!-- ==========================================================================
+         IMMERSIVE 3D HERO
+         ========================================================================== -->
+    <section class="hero" id="home">
+      <div class="hero-globe-stage" aria-hidden="true">
+        <canvas id="hero-globe-canvas"></canvas>
+      </div>
+      <div class="hero-radial-vignette" aria-hidden="true"></div>
+
+      <!-- Floating Product Category Orbit Nodes -->
+      <div class="hero-orbit-chips" aria-hidden="true">
+        <div class="orbit-chip c1"><i class="fa-solid fa-seedling"></i> Brix 7–9 Cherry Tomatoes</div>
+        <div class="orbit-chip c2"><i class="fa-solid fa-capsules"></i> 295 Catalog Formulations</div>
+        <div class="orbit-chip c3"><i class="fa-solid fa-kit-medical"></i> Medical &amp; Surgical Supplies</div>
+        <div class="orbit-chip c4"><i class="fa-solid fa-microchip"></i> IT, AI &amp; Smart CCTV</div>
+      </div>
+
+      <div class="container">
+        <div class="hero-inner">
+          <div class="eyebrow">
+            <span class="eyebrow-dot"></span>
+            <span data-i18n="hero_eyebrow">NEXT-GENERATION GLOBAL TRADE ECOSYSTEM</span>
+          </div>
+
+          <h1 class="hero-headline" data-i18n="hero_title">
+            THE FUTURE OF GLOBAL TRADE STARTS HERE.
+          </h1>
+
+          <p class="hero-sub" data-i18n="hero_subtitle">
+            Connecting Industries. Empowering Businesses. Moving the World Forward.
+          </p>
+
+          <div class="hero-ctas">
+            <a href="#products" class="btn btn-cyber">
+              <i class="fa-solid fa-compass"></i>
+              <span data-i18n="hero_cta_primary">EXPLORE GLOBAL PRODUCTS</span>
+            </a>
+            <a href="https://wa.me/919061231244?text=Hello%20Agrihub%20Export%20Team%2C%20I%20would%20like%20to%20start%20a%20business%20inquiry." target="_blank" rel="noopener" class="btn btn-wa js-wa-direct" data-wa-msg="Hello Agrihub Export Team, I would like to start a business inquiry.">
+              <i class="fa-brands fa-whatsapp"></i>
+              <span data-i18n="hero_cta_secondary">START A BUSINESS INQUIRY</span>
+            </a>
+          </div>
+
+          <div class="hero-telemetry">
+            <i class="fa-solid fa-satellite-dish" style="color:var(--cyan);"></i>
+            <span data-i18n="hero_hint">Move cursor to rotate Earth • Scroll to enter</span>
+          </div>
+        </div>
+
+        <!-- Honest Capability Metrics Strip -->
+        <div class="metrics-strip">
+          <div class="metrics-grid" id="metrics-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         INTERACTIVE INDUSTRY UNIVERSE (3D FLOATING PANELS)
+         ========================================================================== -->
+    <section class="section" id="industries">
+      <div class="container">
+        <div class="section-header">
+          <div class="eyebrow"><span class="eyebrow-dot"></span><span data-i18n="sec_industries_tag">OUR OFFICIAL SECTORS</span></div>
+          <h2 class="section-title" data-i18n="sec_industries_title">13 Business &amp; Export Sectors</h2>
+          <p class="section-sub" data-i18n="sec_industries_sub">
+            Explore our 13 dedicated sectors for product portfolios, technical specs, standards alignment, and instant WhatsApp inquiries.
+          </p>
+        </div>
+
+        <div class="industries-grid" id="industries-grid"></div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         HORIZONTAL STORYTELLING STRIP
+         ========================================================================== -->
+    <section class="section story-strip" aria-label="Export Execution Pipeline">
+      <div class="container">
+        <div class="section-header align-start">
+          <div class="eyebrow"><span class="eyebrow-dot"></span><span data-i18n="sec_story_tag">HORIZONTAL STORYTELLING</span></div>
+          <h2 class="section-title" data-i18n="sec_story_title">From Kerala Origin to Global Ports</h2>
+        </div>
+
+        <div class="story-track">
+          <div class="story-step">
+            <div class="story-num">PHASE 01</div>
+            <h3 data-i18n="story_1_t">01 • Source & Verify</h3>
+            <p data-i18n="story_1_d">Controlled-environment produce, residue-free cardamom, R&amp;D nutraceuticals, medical supplies, and vetted partners aligned with international quality specs.</p>
+          </div>
+          <div class="story-step">
+            <div class="story-num">PHASE 02</div>
+            <h3 data-i18n="story_2_t">02 • Lab Screen & Pack</h3>
+            <p data-i18n="story_2_d">Refractometer Brix 7–9 checks, GC-MS residue testing options, WHO-GMP / HACCP aligned quality controls, and multilingual export packaging.</p>
+          </div>
+          <div class="story-step">
+            <div class="story-num">PHASE 03</div>
+            <h3 data-i18n="story_3_t">03 • Consolidate & Clear</h3>
+            <p data-i18n="story_3_d">HS classification, COO, phytosanitary and health docs, LCL/FCL container consolidation, and Incoterms execution.</p>
+          </div>
+          <div class="story-step">
+            <div class="story-num">PHASE 04</div>
+            <h3 data-i18n="story_4_t">04 • Global Dispatch</h3>
+            <p data-i18n="story_4_d">Coordinated sea freight and air cargo links connecting Cochin Port & Air Cargo hubs with buyers worldwide.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         FUTURISTIC PRODUCT SHOWCASE (HOTSPOTS + FILTERS)
+         ========================================================================== -->
+    <section class="section" id="products">
+      <div class="container">
+        <div class="section-header">
+          <div class="eyebrow"><span class="eyebrow-dot"></span><span data-i18n="sec_products_tag">FUTURISTIC PRODUCT SHOWCASE</span></div>
+          <h2 class="section-title" data-i18n="sec_products_title">Precision-Engineered Export Portfolio</h2>
+          <p class="section-sub" data-i18n="sec_products_sub">
+            Inspect interactive hotspots, compare specifications, and launch instant WhatsApp inquiries.
+          </p>
+        </div>
+
+        <div class="filter-bar" id="product-filters"></div>
+
+        <div class="carousel-controls">
+          <button type="button" class="circle-nav-btn" id="prod-prev" aria-label="Scroll products left"><i class="fa-solid fa-chevron-left"></i></button>
+          <button type="button" class="circle-nav-btn" id="prod-next" aria-label="Scroll products right"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+
+        <div class="products-scroller" id="products-scroller"></div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         FULL PDF PRODUCT CATALOG (NUTRACEUTICALS & FMCG)
+         ========================================================================== -->
+    <section class="section catalog-section" id="catalog">
+      <div class="container">
+        <div class="section-header">
+          <div class="eyebrow"><span class="eyebrow-dot"></span>OFFICIAL PRODUCT CATALOG</div>
+          <h2 class="section-title">Complete Nutraceuticals &amp; FMCG Catalog</h2>
+          <p class="section-sub">
+            Browse every formulation and product from the official Agrihub Technologies Products Catalog. Search or filter by division and tap any item to inquire directly on WhatsApp.
+          </p>
+        </div>
+
+        <div class="cert-badges-wrap">
+          <img src="assets/certifications.png" alt="Certifications: HACCP Certified, ISO 9001:2015, GMP, WHO, FSSAI, FDA, HALAL" class="cert-badges-img">
+        </div>
+        <div class="cert-strip" id="catalog-cert-strip"></div>
+
+        <div class="catalog-controls">
+          <div class="lw-search-wrap" style="max-width:440px; width:100%;">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" id="catalog-search" class="form-input" placeholder="Search 295 products (e.g. Astaxanthin, Whey Gold, F-75, Stevia, Biotin)...">
+          </div>
+          <div class="catalog-count" id="catalog-count"></div>
+        </div>
+
+        <div class="filter-bar catalog-pills" id="catalog-filters"></div>
+        <div id="catalog-results"></div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         ABOUT / R&D PHILOSOPHY, CERTIFICATIONS & CREDENTIALS
+         ========================================================================== -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header">
+          <div class="eyebrow"><span class="eyebrow-dot"></span><span data-i18n="sec_about_tag">RESEARCH &amp; CREDENTIALS</span></div>
+          <h2 class="section-title" data-i18n="sec_about_title">Innovation Is Our Core Philosophy</h2>
+          <p class="section-sub" data-i18n="sec_about_sub">
+            Agrihub Technologies integrates 13 focused business, export, medical, nutraceutical, and technology sectors headquartered in Ulanadu, Pathanamthitta, Kerala, India.
+          </p>
+        </div>
+
+        <div class="glass-panel rd-panel">
+          <p class="rd-quote">“When others see product, we see INNOVATION.”</p>
+          <p class="rd-text">
+            Our research and development approach focuses on combining nutrition and pharmaceutical science to support fitness, sharper minds, and balanced wellness across nutraceuticals, FMCG, gynecology, pediatric care, malnutrition (F-75 / F-100), sports supplements, immunity, orthopedics, and food production.
+          </p>
+          <div class="cert-badges-wrap cert-badges-about">
+            <img src="assets/certifications.png" alt="Certifications: HACCP Certified, ISO 9001:2015, GMP, WHO, FSSAI, FDA, HALAL" class="cert-badges-img">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         GLOBAL TRADE INSIGHTS & BLOG
+         ========================================================================== -->
+    <section class="section blog-section" id="blog">
+      <div class="container">
+        <div class="section-header">
+          <div class="eyebrow"><span class="eyebrow-dot"></span><span data-i18n="sec_blog_tag">TRADE INTELLIGENCE &amp; BLOG</span></div>
+          <h2 class="section-title" data-i18n="sec_blog_title">Global Export Insights &amp; Field Reports</h2>
+          <p class="section-sub" data-i18n="sec_blog_sub">
+            Practical sourcing guides, compliance briefs, cold-chain architecture, and technology notes from Agrihub Technologies.
+          </p>
+        </div>
+
+        <div class="blog-controls">
+          <div class="lw-search-wrap" style="max-width:420px; width:100%;">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" id="blog-search" class="form-input" placeholder="Search articles (e.g. Brix, cardamom, IQF, Incoterms)...">
+          </div>
+          <div class="filter-bar" id="blog-filters" style="margin-bottom:0;"></div>
+        </div>
+
+        <div id="blog-featured"></div>
+        <div class="blog-grid" id="blog-grid"></div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         DIRECT WHATSAPP BUSINESS INQUIRY
+         ========================================================================== -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="inquiry-grid">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-dot"></span><span data-i18n="sec_contact_tag">DIRECT BUSINESS INQUIRY</span></div>
+            <h2 class="section-title" style="text-align:start;" data-i18n="sec_contact_title">Start Your Export Inquiry</h2>
+            <p class="section-sub" data-i18n="sec_contact_sub">
+              All business inquiries, product specs, and export quotes go directly to our team on WhatsApp at +91 906 123 1244 — no forms required.
+            </p>
+
+            <div class="contact-cards">
+              <div class="contact-card">
+                <i class="fa-solid fa-location-dot"></i>
+                <div>
+                  <small>Registered Office</small>
+                  <span>11/267, Second floor, Kanjiram Nilkkunnathil Building, Omalloor-Kulanada Road, Ulanadu, Pathanamthitta, Kerala, India - 689503</span>
+                </div>
+              </div>
+              <div class="contact-card">
+                <i class="fa-solid fa-phone-volume"></i>
+                <div>
+                  <small>Mobile & Trade Desk</small>
+                  <a href="tel:+919061231244">+91 906 123 1244</a> &nbsp;|&nbsp; <a href="tel:+919995568766">+91 9995 568 766</a>
+                </div>
+              </div>
+              <div class="contact-card wa-card">
+                <i class="fa-brands fa-whatsapp"></i>
+                <div>
+                  <small>Direct WhatsApp Export Line</small>
+                  <a href="https://wa.me/919061231244?text=Hello%20Agrihub%20Export%20Team%2C%20I%20would%20like%20to%20start%20a%20business%20inquiry." target="_blank" rel="noopener" class="js-wa-direct" data-wa-msg="Hello Agrihub Export Team, I would like to start a business inquiry." style="color:#4ade80; font-weight:600;">+91 906 123 1244</a>
+                  &nbsp;|&nbsp;
+                  <a href="https://wa.me/919995568766?text=Hello%20Agrihub%20Export%20Team%2C%20I%20would%20like%20to%20start%20a%20business%20inquiry." target="_blank" rel="noopener" style="color:#4ade80; font-weight:600;">+91 9995 568 766</a>
+                </div>
+              </div>
+              <div class="contact-card">
+                <i class="fa-solid fa-envelope"></i>
+                <div>
+                  <small>Official Email</small>
+                  <a href="mailto:info.agrihubtech@gmail.com">info.agrihubtech@gmail.com</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="glass-panel wa-enquiry-panel">
+            <div class="wa-panel-top">
+              <div class="wa-panel-icon" aria-hidden="true">
+                <i class="fa-brands fa-whatsapp"></i>
+              </div>
+              <span class="wa-live-badge"><span class="wa-live-dot"></span> WHATSAPP DESK • +91 906 123 1244</span>
+            </div>
+
+            <h3>Connect Directly on WhatsApp</h3>
+            <p class="wa-panel-desc">
+              No forms to fill. Start an instant WhatsApp conversation with our export team for quotes, MOQs, specifications, and shipping timelines — or pick a sector below for a ready-to-send message.
+            </p>
+
+            <a href="https://wa.me/919061231244?text=Hello%20Agrihub%20Export%20Team%2C%20I%20would%20like%20to%20make%20a%20business%20inquiry%20and%20request%20a%20quote." target="_blank" rel="noopener" class="btn btn-wa wa-main-cta js-wa-direct" data-wa-msg="Hello Agrihub Export Team, I would like to make a business inquiry and request a quote.">
+              <i class="fa-brands fa-whatsapp"></i>
+              <span>Chat on WhatsApp Now</span>
+              <span class="wa-cta-num">+91 906 123 1244</span>
+            </a>
+
+            <div class="wa-quick-wrap">
+              <small class="wa-quick-label">Quick One-Tap Enquiries</small>
+              <div class="wa-quick-grid" id="wa-quick-topics"></div>
+            </div>
+
+            <div class="wa-alt-note">
+              <span>Secondary WhatsApp Desk:</span>
+              <a href="https://wa.me/919995568766?text=Hello%20Agrihub%20Export%20Team%2C%20I%20would%20like%20to%20make%20a%20business%20inquiry." target="_blank" rel="noopener">+91 9995 568 766</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==========================================================================
+       FUTURISTIC FOOTER
+       ========================================================================== -->
+  <footer class="site-footer">
+    <div class="footer-net-bg" aria-hidden="true"></div>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="#home" class="brand footer-brand notranslate" translate="no" aria-label="AGRIHUB TECHNOLOGIES Home">
+            <img src="assets/agrihub-logo.png" alt="AGRIHUB TECHNOLOGIES" class="brand-logo-img footer-logo-img">
+          </a>
+          <p style="font-size:0.88rem; color:var(--text-muted); max-width:340px;" data-i18n="footer_desc">
+            A Diversified Multi-Sector Business, Exports & Technology Group building next-generation global trade infrastructure from Kerala, India.
+          </p>
+          <div class="social-row">
+            <a href="https://wa.me/919061231244" target="_blank" rel="noopener" class="social-btn wa" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="mailto:info.agrihubtech@gmail.com" class="social-btn" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+            <a href="#industries" class="social-btn" aria-label="Industries"><i class="fa-solid fa-globe"></i></a>
+            <a href="#contact" class="social-btn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footer_industries">Our Sectors</h4>
+          <ul class="footer-list">
+            <li><a href="#industries" onclick="openIndustryModal('nutraceuticals')">Nutraceuticals Products</a></li>
+            <li><a href="#industries" onclick="openIndustryModal('medical-devices')">Medical, Surgical &amp; Hospital</a></li>
+            <li><a href="#industries" onclick="openIndustryModal('agriculture-agro')">Agriculture &amp; Agro Products</a></li>
+            <li><a href="#industries" onclick="openIndustryModal('spices-tea-coffee')">Spices, Tea, Coffee &amp; Food</a></li>
+            <li><a href="#industries" onclick="openIndustryModal('fmcg-consumer')">FMCG &amp; Consumer Products</a></li>
+            <li><a href="#industries" onclick="openIndustryModal('travel-hajj-umrah')">Travel with Hajj &amp; Umrah</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footer_products">More Sectors &amp; Catalog</h4>
+          <ul class="footer-list">
+            <li><a href="#industries" onclick="openIndustryModal('industrial-engineering')">Industrial &amp; Engineering</a></li>
+            <li><a href="#industries" onclick="openIndustryModal('construction-materials')">Construction Materials</a></li>
+            <li><a href="#industries" onclick="openIndustryModal('cctv-surveillance')">CCTV &amp; Surveillance Systems</a></li>
+            <li><a href="#industries" onclick="openIndustryModal('business-consultancy')">Business Consultancy</a></li>
+            <li><a href="#industries" onclick="openIndustryModal('online-education')">Online Education Support</a></li>
+            <li><a href="#industries" onclick="openIndustryModal('it-ai-digital')">IT, AI &amp; Digital Solutions</a></li>
+            <li><a href="#industries" onclick="openIndustryModal('apparel-textiles')">Apparel &amp; Textiles</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footer_contact">International Inquiry</h4>
+          <ul class="footer-list">
+            <li style="color:var(--text-muted); font-size:0.84rem;">11/267, Second floor, Kanjiram Nilkkunnathil Building, Omalloor-Kulanada Road, Ulanadu, Pathanamthitta, Kerala, India - 689503</li>
+            <li><a href="tel:+919061231244">+91 906 123 1244</a> / <a href="tel:+919995568766">+91 9995 568 766</a></li>
+            <li><a href="mailto:info.agrihubtech@gmail.com">info.agrihubtech@gmail.com</a></li>
+            <li>
+              <div style="display:flex; flex-wrap:wrap; gap:0.5rem; margin-top:0.35rem;">
+                <button type="button" class="lang-trigger js-open-lang">
+                  <i class="fa-solid fa-globe"></i> Language: <span class="js-lang-code">EN</span>
+                </button>
+                <button type="button" class="lang-trigger js-open-admin">
+                  <i class="fa-solid fa-sliders"></i> Admin • Languages
+                </button>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 <strong>AGRIHUB TECHNOLOGIES</strong>. <span data-i18n="footer_rights">All rights reserved.</span></span>
+        <span style="font-family:var(--font-mono); font-size:0.68rem;">One Group. Multiple Industries. Global Opportunities.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================================================
+       INDUSTRY DETAIL MODAL
+       ========================================================================== -->
+  <div class="modal-backdrop" id="industry-modal" role="dialog" aria-modal="true" aria-labelledby="im-title">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="industry-modal-close" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+      <div class="modal-hero">
+        <img id="im-img" src="" alt="">
+        <div class="modal-hero-text">
+          <span class="ind-code" id="im-code">IND-01</span>
+          <h2 id="im-title" style="margin-top:0.55rem;">Industry</h2>
+        </div>
+      </div>
+      <div class="modal-body">
+        <p id="im-desc" style="color:var(--text-silver); line-height:1.75;"></p>
+        <div style="display:flex; flex-wrap:wrap; gap:0.5rem;" id="im-standards"></div>
+
+        <div>
+          <h3 style="font-family:var(--font-display); font-size:1.1rem; color:#fff; margin-bottom:0.85rem;">Featured Export Products</h3>
+          <div class="modal-products-grid" id="im-products"></div>
+        </div>
+
+        <div>
+          <h3 style="font-family:var(--font-display); font-size:1.1rem; color:#fff; margin-bottom:0.65rem;">Technical Specifications & Terms</h3>
+          <table class="specs-table"><tbody id="im-specs"></tbody></table>
+        </div>
+
+        <div class="modal-cta-row">
+          <a id="im-wa-btn" href="#" target="_blank" rel="noopener" class="btn btn-wa btn-sm">
+            <i class="fa-brands fa-whatsapp"></i> WhatsApp Export Team
+          </a>
+          <a id="im-rfq-btn" href="https://wa.me/919061231244?text=Hello%20Agrihub%20Export%20Team%2C%20I%20would%20like%20to%20request%20an%20export%20quote." target="_blank" rel="noopener" class="btn btn-cyber btn-sm">
+            <i class="fa-solid fa-paper-plane"></i> Request Export Quote
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       FULL-SCREEN FIRST-VISIT LANGUAGE WELCOME EXPERIENCE
+       ========================================================================== -->
+  <div class="lw-overlay" id="lang-welcome" role="dialog" aria-modal="true" aria-labelledby="lw-title">
+    <canvas class="lw-canvas" id="lw-canvas" aria-hidden="true"></canvas>
+    <div class="lw-shell">
+      <button type="button" class="modal-close" id="lw-close-btn" aria-label="Close language picker"><i class="fa-solid fa-xmark"></i></button>
+      <div class="lw-header">
+        <div class="lw-brand-wrap">
+          <img src="assets/agrihub-logo.png" alt="AGRIHUB TECHNOLOGIES" class="lw-brand-logo">
+        </div>
+        <h2 id="lw-title" data-i18n="lang_welcome_title">Welcome to Agrihub Technologies.</h2>
+        <p data-i18n="lang_welcome_sub">Choose your language to continue.</p>
+      </div>
+
+      <div class="lw-recommended" id="lw-recommended"></div>
+
+      <div class="lw-controls">
+        <div class="lw-search-wrap">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="text" id="lw-search" class="form-input" placeholder="Search language, native name, code (e.g. العربية, fr, zh-TW, Malayalam)...">
+        </div>
+        <div class="lw-view-toggle">
+          <button type="button" class="lw-view-btn active" data-mode="regional">By Region</button>
+          <button type="button" class="lw-view-btn" data-mode="alpha">A–Z</button>
+        </div>
+      </div>
+
+      <div class="lw-count" id="lw-count"></div>
+      <div class="lw-gt-bar notranslate" translate="no">
+        <div style="display:flex; align-items:center; gap:0.55rem; font-size:0.78rem; color:var(--text-silver);">
+          <i class="fa-solid fa-wand-magic-sparkles" style="color:var(--cyan);"></i>
+          <span><strong>Google Translate Live Widget</strong> — instant full-page translation for all Google-supported languages</span>
+        </div>
+        <div id="google_translate_welcome"></div>
+      </div>
+      <div class="lw-list" id="lw-list"></div>
+
+      <div class="lw-footer">
+        <button type="button" class="btn btn-glass btn-sm" id="lw-skip-btn">Skip &amp; Use Default</button>
+        <div style="display:flex; gap:0.6rem; flex-wrap:wrap;">
+          <button type="button" class="btn btn-glass btn-sm js-open-admin"><i class="fa-solid fa-sliders"></i> Manage Languages</button>
+          <button type="button" class="btn btn-cyber btn-sm" id="lw-continue-btn"><i class="fa-solid fa-arrow-right"></i> Continue</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       ADMIN LANGUAGE, TRANSLATION, SEO & RFQ MANAGEMENT MODAL
+       ========================================================================== -->
+  <div class="modal-backdrop" id="admin-lang-modal" role="dialog" aria-modal="true" aria-labelledby="adm-title">
+    <div class="modal-dialog adm-dialog">
+      <button type="button" class="modal-close" id="admin-lang-close" aria-label="Close admin panel"><i class="fa-solid fa-xmark"></i></button>
+      <div class="eyebrow"><span class="eyebrow-dot"></span>ADMIN CONSOLE</div>
+      <h2 id="adm-title" style="font-family:var(--font-display); color:#fff; font-size:1.55rem;">Global Language &amp; Translation Management</h2>
+      <div class="adm-tabs">
+        <button type="button" class="adm-tab active" data-tab="langs">Languages</button>
+        <button type="button" class="adm-tab" data-tab="translations">UI Translations &amp; Review</button>
+        <button type="button" class="adm-tab" data-tab="products">Product Translations</button>
+        <button type="button" class="adm-tab" data-tab="blog">Blog CMS</button>
+        <button type="button" class="adm-tab" data-tab="seo">SEO, WhatsApp &amp; Provider</button>
+        <button type="button" class="adm-tab" data-tab="rfq">RFQ Inbox (Local)</button>
+      </div>
+      <div id="adm-body"></div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       BLOG ARTICLE READER MODAL
+       ========================================================================== -->
+  <div class="modal-backdrop" id="blog-modal" role="dialog" aria-modal="true" aria-labelledby="bm-title">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="blog-modal-close" aria-label="Close article"><i class="fa-solid fa-xmark"></i></button>
+      <div class="modal-hero">
+        <img id="bm-img" src="" alt="">
+        <div class="modal-hero-text">
+          <span class="ind-code" id="bm-cat">Insights</span>
+          <h2 id="bm-title" style="margin-top:0.55rem;">Article</h2>
+        </div>
+      </div>
+      <div class="modal-body">
+        <p id="bm-meta" style="font-family:var(--font-mono); font-size:0.74rem; color:var(--text-dim);"></p>
+        <p id="bm-excerpt" style="color:var(--text-bright); font-size:1.05rem; line-height:1.7;"></p>
+        <div id="bm-sections" class="bm-sections"></div>
+        <div id="bm-takeaways" class="bm-takeaways"></div>
+        <div class="modal-cta-row">
+          <button type="button" id="bm-copy-btn" class="btn btn-glass btn-sm"><i class="fa-solid fa-share-nodes"></i> Share</button>
+          <button type="button" id="bm-rel-btn" class="btn btn-glass btn-sm"><i class="fa-solid fa-layer-group"></i> View Related Sector</button>
+          <a id="bm-wa-btn" href="#" target="_blank" rel="noopener" class="btn btn-wa btn-sm"><i class="fa-brands fa-whatsapp"></i> Ask Export Team</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       FLOATING FUTURISTIC WHATSAPP BUTTON
+       ========================================================================== -->
+  <div class="wa-fab-wrap">
+    <span class="wa-tooltip">Talk to Our Export Team</span>
+    <a href="https://wa.me/919061231244?text=Hello%20Agrihub%20Export%20Team%2C%20I%20would%20like%20to%20inquire%20about%20your%20global%20export%20products." target="_blank" rel="noopener" class="wa-fab" aria-label="Talk to Our Export Team on WhatsApp">
+      <i class="fa-brands fa-whatsapp"></i>
+    </a>
+  </div>
+
+  <!-- Deferred GSAP + ScrollTrigger (graceful fallback when offline) -->
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+
+  <!-- Platform Modules -->
+  <script defer src="js/supabase-config.js"></script>
+  <script defer src="js/data.js"></script>
+  <script defer src="js/catalog-pdf.js"></script>
+  <script defer src="js/languages-db.js"></script>
+  <script defer src="js/google-services.js"></script>
+  <script defer src="js/google-translate.js"></script>
+  <script defer src="js/i18n.js"></script>
+  <script defer src="js/lang-admin.js"></script>
+  <script defer src="js/globe.js"></script>
+  <script defer src="js/blog.js"></script>
+  <script defer src="js/main.js"></script>
+  <!-- Embedded Google Translate Website Element -->
+  <script async src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+</body>
+</html>

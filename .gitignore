@@ -1,0 +1,9 @@
+# Unrelated large video assets (keeps the website repo clean & lightweight)
+republic_day_2027/
+
+# OS / editor metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+__pycache__/
+*.pyc
